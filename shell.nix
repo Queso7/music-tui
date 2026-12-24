@@ -5,4 +5,6 @@ in
 pkgs. mkShell{
     packages=with pkgs;
     [cargo rustc clippy rustfmt rust-analyzer];
-    }
+    
+    RUST_SRC_PATH = "${pkgs.rustPlatform.rustLibSrc}";
+}
